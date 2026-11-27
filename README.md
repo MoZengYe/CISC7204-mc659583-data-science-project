@@ -186,7 +186,7 @@ comparison. All three PNG files are saved at 300 DPI.
 ### Repository structure
 
 ```text
-data-science-project/
+CISC7204-mc659583-data-science-project/
 ├── README.md
 ├── analysis.py
 ├── analysis.ipynb
