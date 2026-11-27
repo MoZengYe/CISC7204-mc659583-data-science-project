@@ -1,0 +1,63 @@
+{
+  "dataset": {
+    "rows": 1704,
+    "countries": 142,
+    "years": [
+      1952,
+      2007
+    ],
+    "missing_cells": 0
+  },
+  "cross_section_2007": {
+    "n_countries": 142,
+    "pearson_r_log10_gdp_vs_life_exp": 0.809,
+    "pearson_p_value": 4.11537e-34,
+    "simple_r_squared": 0.6544,
+    "simple_slope_years_per_10x_gdp": 16.5851,
+    "simple_slope_ci_95": [
+      14.5714,
+      18.5987
+    ],
+    "continent_model_r_squared": 0.7674,
+    "continent_model_slope_years_per_10x_gdp": 10.6628,
+    "continent_model_slope_ci_95": [
+      8.2612,
+      13.0643
+    ],
+    "median_life_expectancy_by_continent": {
+      "Africa": 52.9265,
+      "Asia": 72.396,
+      "Americas": 72.899,
+      "Europe": 78.6085,
+      "Oceania": 80.7195
+    }
+  },
+  "change_1952_2007": {
+    "n_countries": 142,
+    "mean_life_expectancy_1952": 49.0576,
+    "mean_life_expectancy_2007": 67.0074,
+    "mean_life_gain_years": 17.9498,
+    "median_life_gain_years": 18.3915,
+    "pearson_r_gdp_cagr_vs_life_gain": 0.1145,
+    "pearson_p_value": 0.1749,
+    "r_squared": 0.0131,
+    "ols_slope_years_per_1pp_gdp_cagr": 0.6374,
+    "top_gain": {
+      "country": "Oman",
+      "life_gain_years": 38.062,
+      "gdp_cagr_pct": 4.6541
+    },
+    "bottom_gain": {
+      "country": "Zimbabwe",
+      "life_gain_years": -4.964,
+      "gdp_cagr_pct": 0.2614
+    },
+    "mean_life_gain_by_continent": {
+      "Asia": 24.4141,
+      "Americas": 20.3283,
+      "Africa": 15.6705,
+      "Europe": 13.2401,
+      "Oceania": 11.4645
+    }
+  }
+}

@@ -1,0 +1,87 @@
+2007 CROSS-SECTION: INCOME ONLY
+================================================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                lifeExp   R-squared:                       0.654
+Model:                            OLS   Adj. R-squared:                  0.652
+Method:                 Least Squares   F-statistic:                     265.2
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):           4.12e-34
+Time:                        14:31:19   Log-Likelihood:                -479.26
+No. Observations:                 142   AIC:                             962.5
+Df Residuals:                     140   BIC:                             968.4
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+==============================================================================
+                 coef    std err          t      P>|t|      [0.025      0.975]
+------------------------------------------------------------------------------
+Intercept      4.9496      3.858      1.283      0.202      -2.677      12.576
+log10_gdp     16.5851      1.019     16.283      0.000      14.571      18.599
+==============================================================================
+Omnibus:                       40.647   Durbin-Watson:                   2.154
+Prob(Omnibus):                  0.000   Jarque-Bera (JB):               72.274
+Skew:                          -1.341   Prob(JB):                     2.02e-16
+Kurtosis:                       5.240   Cond. No.                         26.1
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+2007 CROSS-SECTION: INCOME + CONTINENT
+================================================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:                lifeExp   R-squared:                       0.767
+Model:                            OLS   Adj. R-squared:                  0.759
+Method:                 Least Squares   F-statistic:                     89.72
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):           2.52e-41
+Time:                        14:31:19   Log-Likelihood:                -451.17
+No. Observations:                 142   AIC:                             914.3
+Df Residuals:                     136   BIC:                             932.1
+Df Model:                           5                                         
+Covariance Type:            nonrobust                                         
+============================================================================================
+                               coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------------------
+Intercept                   20.1376      4.033      4.993      0.000      12.162      28.113
+C(continent)[T.Americas]    11.6942      1.655      7.068      0.000       8.422      14.966
+C(continent)[T.Asia]        10.1144      1.476      6.852      0.000       7.195      13.034
+C(continent)[T.Europe]      11.2682      1.894      5.951      0.000       7.524      15.013
+C(continent)[T.Oceania]     12.9293      4.521      2.860      0.005       3.989      21.870
+log10_gdp                   10.6628      1.214      8.780      0.000       8.261      13.064
+==============================================================================
+Omnibus:                       11.329   Durbin-Watson:                   2.139
+Prob(Omnibus):                  0.003   Jarque-Bera (JB):               17.745
+Skew:                          -0.397   Prob(JB):                     0.000140
+Kurtosis:                       4.539   Cond. No.                         40.9
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
+
+COUNTRY CHANGE: GDP GROWTH AND LIFE EXPECTANCY GAIN
+================================================================================
+                            OLS Regression Results                            
+==============================================================================
+Dep. Variable:        life_gain_years   R-squared:                       0.013
+Model:                            OLS   Adj. R-squared:                  0.006
+Method:                 Least Squares   F-statistic:                     1.859
+Date:                Fri, 27 Nov 2026   Prob (F-statistic):              0.175
+Time:                        14:31:19   Log-Likelihood:                -497.52
+No. Observations:                 142   AIC:                             999.0
+Df Residuals:                     140   BIC:                             1005.
+Df Model:                           1                                         
+Covariance Type:            nonrobust                                         
+================================================================================
+                   coef    std err          t      P>|t|      [0.025      0.975]
+--------------------------------------------------------------------------------
+Intercept       16.7279      1.125     14.873      0.000      14.504      18.951
+gdp_cagr_pct     0.6374      0.467      1.364      0.175      -0.287       1.561
+==============================================================================
+Omnibus:                        1.931   Durbin-Watson:                   1.651
+Prob(Omnibus):                  0.381   Jarque-Bera (JB):                1.523
+Skew:                          -0.062   Prob(JB):                        0.467
+Kurtosis:                       2.508   Cond. No.                         4.44
+==============================================================================
+
+Notes:
+[1] Standard Errors assume that the covariance matrix of the errors is correctly specified.
